@@ -1,0 +1,16 @@
+# Case notes and local state
+soc-cases/
+.last_timestamp
+
+# Passwords, keys and certificates
+.env
+*.bat
+*.tar
+*passwords*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Python cache
+__pycache__/
