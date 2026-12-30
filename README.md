@@ -2,19 +2,13 @@
 
 A small Python script that reads alerts from a Wazuh indexer and writes a draft case note for each one, to speed up first-line SOC triage. It does not change anything in Wazuh or on any endpoint.
 
-
-
 ## Contents
-
-
 
 1\. About this tool - wazuh-triage-helper
 
 2\. Triage script - triage\_helper.py
 
 3\. Sample case note - samples/sample-case-note.md
-
-
 
 ## How It Works
 
@@ -42,16 +36,12 @@ flowchart LR
 * Lists MITRE ATT\&CK IDs and techniques when the rule has them
 * Can run once, or check every 5 minutes
 
-## 
-
 ## Requirements
 
 * Python 3
 * The `requests` library: `pip install requests`
 * A Wazuh account that can read `wazuh-alerts-\\\\\\\*`
 * Network access to the Wazuh indexer (port 9200)
-
-## 
 
 ## Usage
 
@@ -70,8 +60,6 @@ python triage\\\\\\\_helper.py
 
 Add `--loop` to keep checking every 5 minutes. Press Ctrl+C to stop.
 
-## 
-
 ## Configuration
 
 |Environment variable|Purpose|
@@ -82,16 +70,12 @@ Add `--loop` to keep checking every 5 minutes. Press Ctrl+C to stop.
 |`VT\\\\\\\_API\\\\\\\_KEY`|VirusTotal API key (optional)|
 |`ABUSEIPDB\\\\\\\_KEY`|AbuseIPDB API key (optional)|
 
-## 
-
 ## Limitations
 
 * Built for a lab: TLS certificate verification is disabled because of Wazuh's self-signed certificate. Enable it before using this anywhere else.
 * Case notes are drafts. Verify them against the raw alert before acting.
 * Case notes can contain hostnames, usernames and IP addresses. Do not commit them.
 * With a VirusTotal key set, public IPs and file hashes are sent to VirusTotal. With an AbuseIPDB key set, public IPs are sent to AbuseIPDB.
-
-
 
 
 
