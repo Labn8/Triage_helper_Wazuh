@@ -84,5 +84,5 @@ Add `--loop` to keep checking every 5 minutes. Press Ctrl+C to stop.
 * Using an SSH tunnel to reach the Wazuh indexer when port 9200 was not reachable directly.
 * Paging through alerts carefully so that none are skipped or overwritten.
 * Reading a high-severity Sysmon alert and recognising a likely false positive.
-* Keeping credentials and sensitive log data out of a repository.
+
 
