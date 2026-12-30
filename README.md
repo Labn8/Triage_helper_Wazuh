@@ -19,13 +19,18 @@ A small Python script that reads alerts from a Wazuh indexer and writes a draft 
 ## How It Works
 
 ```mermaid
+
 flowchart LR
-    A\\\[Sysmon] --> B\\\[Wazuh agent]
-    B --> C\\\[Wazuh server and indexer]
-    C --> D\\\[Triage helper]
-    D --> E\\\[Draft case note]
 
+&#x20;   A\[Sysmon] --> B\[Wazuh agent]
 
+&#x20;   B --> C\[Wazuh server and indexer]
+
+&#x20;   C --> D\[Triage helper]
+
+&#x20;   D --> E\[Draft case note]
+
+```
 
 ## Features
 
@@ -37,12 +42,16 @@ flowchart LR
 * Lists MITRE ATT\&CK IDs and techniques when the rule has them
 * Can run once, or check every 5 minutes
 
+## 
+
 ## Requirements
 
 * Python 3
 * The `requests` library: `pip install requests`
 * A Wazuh account that can read `wazuh-alerts-\\\\\\\*`
 * Network access to the Wazuh indexer (port 9200)
+
+## 
 
 ## Usage
 
@@ -61,6 +70,8 @@ python triage\\\\\\\_helper.py
 
 Add `--loop` to keep checking every 5 minutes. Press Ctrl+C to stop.
 
+## 
+
 ## Configuration
 
 |Environment variable|Purpose|
@@ -71,6 +82,8 @@ Add `--loop` to keep checking every 5 minutes. Press Ctrl+C to stop.
 |`VT\\\\\\\_API\\\\\\\_KEY`|VirusTotal API key (optional)|
 |`ABUSEIPDB\\\\\\\_KEY`|AbuseIPDB API key (optional)|
 
+## 
+
 ## Limitations
 
 * Built for a lab: TLS certificate verification is disabled because of Wazuh's self-signed certificate. Enable it before using this anywhere else.
@@ -80,7 +93,7 @@ Add `--loop` to keep checking every 5 minutes. Press Ctrl+C to stop.
 
 
 
-```
+
 
 ## What I Learned
 
